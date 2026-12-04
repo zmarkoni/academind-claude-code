@@ -1,0 +1,14 @@
+# Dependabot has no security updates for Bun (version updates only),
+# so keep dependencies current weekly, grouped into one PR.
+# Docs: https://docs.github.com/en/code-security/reference/supply-chain-security/supported-ecosystems-and-repositories
+version: 2
+updates:
+  - package-ecosystem: "bun"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
